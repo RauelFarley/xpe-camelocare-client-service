@@ -1,0 +1,21 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: camelocare-client-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/camelocare_client_db
+    username: camelocare_client_app
+    password: xpe261
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
