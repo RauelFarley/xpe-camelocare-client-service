@@ -159,3 +159,10 @@ Exclusão de cadastros, autenticação e autorização, paginação e integraç�
 ## Contexto acadêmico
 
 O CameloCare é desenvolvido na pós-graduação em Arquitetura de Software com IA da XP Educação.
+
+## Swagger UI e OpenAPI
+
+- [Swagger UI](http://localhost:8081/swagger-ui/index.html)
+- [Documento OpenAPI](http://localhost:8081/v3/api-docs)
+
+Inicie o serviço na porta 8081 e abra a interface para consultar parâmetros, corpos e respostas.
